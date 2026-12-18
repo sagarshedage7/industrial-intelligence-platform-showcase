@@ -1,6 +1,6 @@
 # FactoryMind AI: A Local-First Physical AI Platform for the Shop Floor
 
-<!-- add image: ![FactoryMind AI hero infographic](images/hero-infographic.png) -->
+![FactoryMind AI hero infographic](images/hero-infographic.png)
 <!-- IMAGE: hero-infographic.png — CHALLENGE / SOLUTION / IMPACT poster for FactoryMind AI (prompt in infographic-prompts.md). -->
 
 *See · Analyse · Optimise · Transform*
@@ -107,7 +107,7 @@ All figures come from the project's own test reports. Most were measured on simu
 | Floor-scan change detection | 6 of 6 planted changes found, 0 false findings on a re-scan | Simulated LiDAR scans of a sample hall |
 | Helmet detection | mAP50 0.896 on the trained helmet model | Training/validation set |
 
-<!-- add image: ![Architecture infographic](images/architecture-infographic.png) -->
+![Architecture infographic](images/architecture-infographic.png)
 <!-- IMAGE: architecture-infographic.png — sources → local platform → measure/plan/operate/safety outputs (prompt in infographic-prompts.md). -->
 
 ## Limitations and roadmap
